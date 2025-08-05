@@ -1,0 +1,21 @@
+.greenBox {
+  color: green;
+  font-weight: bold;
+}
+
+.blueBox {
+  color: blue;
+  font-style: italic;
+}
+
+.greenBlock {
+  background-color: lightgreen;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.blueBlock {
+  background-color: lightblue;
+  padding: 10px;
+  border-radius: 5px;
+}
